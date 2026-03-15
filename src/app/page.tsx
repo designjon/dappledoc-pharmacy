@@ -236,7 +236,7 @@ export default function HomePage() {
       <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
         <div className="dappledoc-card">
           <div className="text-2xl font-bold text-dappledoc-heading">{stats.totalPharmacies.toLocaleString()}</div>
-          <div className="text-gray-600">Total Pharmacies</div>
+          <div className="text-gray-600">Verified Pharmacies</div>
         </div>
         <div className="dappledoc-card">
           <div className="text-2xl font-bold text-dappledoc-heading">{stats.zipCodes}</div>
