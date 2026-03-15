@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F5F4F4;
+  --foreground: #222222;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.dappledoc-btn {
+  background: linear-gradient(93deg, #00236A -8.24%, #00509A 100%);
+  color: white;
+  border-radius: 12px;
+  padding: 12px 24px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dappledoc-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 35, 106, 0.2);
+}
+
+.dappledoc-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.dappledoc-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+}
+
+.dappledoc-link {
+  color: #014D98;
+  text-decoration: none;
+}
+
+.dappledoc-link:hover {
+  text-decoration: underline;
+}
+
+.confidence-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.confidence-high {
+  background: #10B981;
+  color: white;
+}
+
+.confidence-medium {
+  background: #F59E0B;
+  color: white;
+}
+
+.confidence-low {
+  background: #EF4444;
+  color: white;
+}
+
+.logo-text {
+  color: #00236A;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.logo-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #00509A;
+  display: inline-block;
+  margin-right: 8px;
+}
+
+input[type="text"], input[type="tel"], select {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 16px;
+  width: 100%;
+}
+
+input[type="text"]:focus, input[type="tel"]:focus, select:focus {
+  outline: none;
+  border-color: #014D98;
+  box-shadow: 0 0 0 3px rgba(1, 77, 152, 0.1);
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid #e5e7eb;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background: #f9fafb;
+  font-weight: 600;
+}
+
+tr:hover {
+  background: #f9fafb;
+}
+
+.loading {
+  display: inline-block;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
