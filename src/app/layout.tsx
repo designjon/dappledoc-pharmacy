@@ -17,7 +17,7 @@ export default function RootLayout({
         <header className="bg-white shadow-sm border-b border-gray-200">
           <div className="max-w-7xl mx-auto px-4 py-4 sm:px-6 lg:px-8">
             <div className="flex items-center gap-3">
-              <img src="/dappledoc-logo-color.png" alt="DappleDoc" className="h-5 w-auto" />
+              <img src="/dappledoc-logo-color.png" alt="DappleDoc" className="h-6 w-auto" />
               <div>
                 <p className="text-gray-600 text-sm">Pharmacy Directory</p>
               </div>
